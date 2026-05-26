@@ -693,7 +693,6 @@ task.spawn(function()
         playTrack(assetId)
         task.wait() -- Small buffer between tracks
     end
-    end
     end)
     print("Playlist finished.")local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Workspace = game:GetService("Workspace")
